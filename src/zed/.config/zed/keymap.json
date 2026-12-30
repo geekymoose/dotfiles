@@ -3,9 +3,8 @@
 // Run `zed: open default keymap` to check the default values
 [
   {
-    "context": "Workspace",
     "bindings": {
-      "ctrl-`": "workspace::ToggleBottomDock",
+      "alt-o": "editor::SwitchSourceHeader",
     },
   },
   {
@@ -15,8 +14,9 @@
     },
   },
   {
+    "context": "Workspace",
     "bindings": {
-      "alt-o": "editor::SwitchSourceHeader",
+      "ctrl-`": "workspace::ToggleBottomDock",
     },
   },
 ]
