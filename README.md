@@ -5,17 +5,16 @@ These are targeted for my use cases, but feel free to use any of them.
 
 ## Project Structure
 
+- `build/` - Build scripts and package lists
 - `src/` - Configuration source files organized by application
-- `build/setup-links.ps1` - Script to create configuration symlinks on Windows
-- `build/exec_pacman.sh` - Script to install all Archlinux packages
-- `build/exec_stow.sh` - Script to create configuration symlinks on Linux
-- `build/pkglist_pacman.txt` - List of required Archlinux packages
+- `AGENTS.md` - Instructions for AI agents working in this repository
 - `LICENSE` - Project license information
 - `README.md` - Project introduction for humans
 
 ## Features
 
 - [`Alacritty`](./src/alacritty/.config/alacritty/) - GPU-accelerated terminal emulator
+- [`AutoHotkey`](./src/autohotkey/.config/autohotkey/) - Windows keyboard shortcuts
 - [`Bash`](./src/bash/) - Bash specific configuration
 - [`Dunst`](./src/dunst/.config/dunst/) - Lightweight notification daemon
 - [`Git`](./src/git/.config/git/) - Version control
@@ -24,6 +23,7 @@ These are targeted for my use cases, but feel free to use any of them.
 - [`Mime`](./src/mime/.config/) - Default applications
 - [`NeoVim`](./src/nvim/.config/nvim/) - Text editor
 - [`OpenCode`](./src/opencode/.config/opencode/) - AI coding agent
+- [`PowerShell`](./src/powershell/.config/powershell/) - Windows shell configuration
 - [`Qt`](./src/qt/.config/) - Qt theme
 - [`Rofi`](./src/rofi/.config/rofi/) - Application launcher
 - [`Scripts`](./src/scripts/.local/bin/) - Custom shell scripts and utilities
@@ -46,10 +46,10 @@ Each package in `src` folder is organized the same way it lives on the local com
 
 ```sh
 # Install all packages (Archlinux)
-sudo ./bash/exec_pacman.sh
+sudo ./build/exec_pacman.sh
 
 # Create all symlinks (any distributions)
-./bash/exec_stow.sh
+./build/exec_stow.sh
 
 # Setup Neovim plugins (any distribution)
 nvim # Then run :PlugInstall
@@ -69,6 +69,14 @@ cp your_bg_lock.png $HOME/.local/share/backgrounds/lock.png
 # Autostart the lemurs display manager (any distribution)
 systemctl enable lemurs
 ```
+
+## Platform Notes
+
+- Linux configurations use GNU Stow for symlink management (`exec_stow.sh`)
+- Windows configurations use PowerShell script (`exec_mklink.ps1`)
+- Some applications have cross-platform configs
+- Sway, Dunst, Rofi are Linux-only (Wayland)
+- PowerShell, AutoHotkey are Windows-only
 
 ## Fonts
 
