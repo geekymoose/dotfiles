@@ -1,27 +1,18 @@
 {
-  // Editor
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.renderSideBySide": false,
   "editor.codeLens": false,
-  "editor.inlayHints.enabled": "offUnlessPressed",
   "editor.fontFamily": "'CaskaydiaMono Nerd Font Mono', 'Cascadia Cove', monospace",
   "editor.fontSize": 16,
+  "editor.inlayHints.enabled": "offUnlessPressed",
   "editor.minimap.enabled": false,
   "editor.minimap.showSlider": "always",
   "editor.renderWhitespace": "all",
-
-  // Explorer
   "explorer.excludeGitIgnore": true,
-
-  // Workbench
-  "workbench.activityBar.location": "top",
-  "workbench.iconTheme": "simple-icons",
-  "workbench.colorTheme": "Dark Modern",
-
-  // DiffEditor
-  "diffEditor.renderSideBySide": false,
-  "diffEditor.ignoreTrimWhitespace": false,
-
-  // Extensions
   "extensions.experimental.affinity": {
     "asvetliakov.vscode-neovim": 1
-  }
+  },
+  "workbench.activityBar.location": "top",
+  "workbench.colorTheme": "Dark Modern",
+  "workbench.iconTheme": "simple-icons"
 }
