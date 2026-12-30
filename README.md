@@ -8,6 +8,7 @@ These are targeted for my use cases, but feel free to use any of them.
 - `build/` - Build scripts and package lists
 - `src/` - Configuration source files organized by application
 - `AGENTS.md` - Instructions for AI agents working in this repository
+- `codebook.toml` - Codebook spell checker word list
 - `LICENSE` - Project license information
 - `README.md` - Project introduction for humans
 
@@ -72,8 +73,8 @@ systemctl enable lemurs
 
 ## Platform Notes
 
-- Linux configurations use GNU Stow for symlink management (`exec_stow.sh`)
-- Windows configurations use PowerShell script (`exec_mklink.ps1`)
+- Linux configurations use GNU Stow for symlink management (`build/exec_stow.sh`)
+- Windows configurations use PowerShell script (`build/exec_mklink.ps1`)
 - Some applications have cross-platform configs
 - Sway, Dunst, Rofi are Linux-only (Wayland)
 - PowerShell, AutoHotkey are Windows-only
@@ -81,7 +82,7 @@ systemctl enable lemurs
 ## Fonts
 
 > The fonts I use.
-> On Archlinux, you can see the required packages in `pkglist_pacman.txt`.
+> On Archlinux, you can see the required packages in `build/pkglist_pacman.txt`.
 
 - **CaskaydiaMono Nerd Font** - For code and terminal
 - **NotoSans** - For system UI
